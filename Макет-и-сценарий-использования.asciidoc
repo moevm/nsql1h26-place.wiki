@@ -1,5 +1,5 @@
 # Макет 
-image::url[ui_mockup.png]
+image::url[https://github.com/moevm/nsql1h26-place/blob/main/ui_mockup.png?raw=true]
 # Сценарий использования
 ## 1. Регистрация пользователя
 
